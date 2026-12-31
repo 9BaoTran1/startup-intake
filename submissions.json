@@ -1,0 +1,26 @@
+[
+  {
+    "id": "S-001",
+    "name": "AlpenCharge AG",
+    "email": "team@alpencharge.example",
+    "website": "https://alpencharge.example",
+    "stage": "Early",
+    "description": "Battery swap stations for electric delivery bikes in mountain towns."
+  },
+  {
+    "id": "S-002",
+    "name": "LakeSense",
+    "email": "hello@lakesense.example",
+    "website": "https://lakesense.example",
+    "stage": "",
+    "description": "Low-cost sensors that warn swimmers about water quality."
+  },
+  {
+    "id": "S-003",
+    "name": "Alpencharge",
+    "email": "anna@mail.example",
+    "website": "www.alpencharge.example/en",
+    "stage": "Early",
+    "description": "Battery swap stations for electric delivery bikes in mountain towns and villages."
+  }
+]
