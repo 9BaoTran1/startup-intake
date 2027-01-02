@@ -1,9 +1,17 @@
 # Startup submission intake
 
-A small script that checks three fictional startup submissions and gives each one a status. It only uses the Python standard library.
+Checks startup submissions, asks for what is missing, links duplicates and leaves the real decisions to a person.
 
-    python intake.py submissions.json
-    python -m unittest
+![Result of the three sample submissions](docs/result.svg)
+
+One Python file, standard library only. All three startups are fictional.
+
+```bash
+git clone https://github.com/9BaoTran1/startup-intake
+cd startup-intake
+python intake.py submissions.json   # prints the result as JSON
+python -m unittest                  # 7 tests
+```
 
 | Submission | Status | Why |
 |---|---|---|
